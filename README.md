@@ -5,7 +5,7 @@
 <br>
 
 
-<img width="1200" height="700" alt="Image" src="https://github.com/user-attachments/assets/ef5def14-6bab-434a-b1fc-fc59427bc416" />
+<img width="1200" height="700" alt="Image" src="https://github.com/user-attachments/assets/b6b181ff-3e77-44fb-9bb9-49247845062c" />
 
 
 ## Implementação da versão em Ruby (Sem Cache)
