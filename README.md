@@ -1,6 +1,6 @@
 # Análise de Testes de Carga - Locust
 
-<img width="1200" height="700" alt="Image" src="https://github.com/user-attachments/assets/30ae0f08-0319-42d4-8d79-2e6eb05f7473" />
+<img width="1200" height="700" alt="Image" src="https://github.com/user-attachments/assets/e2112d19-f5a7-4143-9deb-537d8a62dcbc" />
 
 <br>
 
