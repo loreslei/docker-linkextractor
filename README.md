@@ -1,13 +1,5 @@
 # Análise de Testes de Carga - Locust
 
-<img width="1200" height="700" alt="Image" src="https://github.com/user-attachments/assets/e2112d19-f5a7-4143-9deb-537d8a62dcbc" />
-
-<br>
-
-
-<img width="1200" height="700" alt="Image" src="https://github.com/user-attachments/assets/b6b181ff-3e77-44fb-9bb9-49247845062c" />
-
-
 ## Implementação da versão em Ruby (Sem Cache)
 Para criar a versão da API Ruby sem a utilização de cache (`step6-no-cache`), as seguintes alterações foram feitas em relação ao `step6`:
 1. **Remoção do Redis**: A dependência `redis` foi removida do arquivo `Gemfile`.
@@ -38,6 +30,11 @@ Os testes de carga foram divididos em 3 cenários distintos, com cada um rodando
 ## Análise e Conclusão dos Gráficos
 
 ### 1. Gráfico de Percentil 95 (P95)
+
+<br>
+<img width="1200" height="700" alt="Image" src="https://github.com/user-attachments/assets/e2112d19-f5a7-4143-9deb-537d8a62dcbc" />
+<br>
+
 O gráfico de tempo de resposta expõe as latências máximas para 95% das requisições (eixo Y em escala logarítmica).
 - **Python (com cache)** foi a opção imbatível. Sua resposta para 95% das consultas ficou **abaixo de 10ms**, mesmo na carga pesada.
 - **Python (sem cache)** revelou a sobrecarga natural de refazer as consultas de HTML todas as vezes, disparando de ~1300ms (Carga Leve) até picos de 6200ms na Carga Pesada.
@@ -46,6 +43,11 @@ O gráfico de tempo de resposta expõe as latências máximas para 95% das requi
 **Conclusão**: O uso de Cache (Redis) na API Python proporciona uma performance brutal e com estabilidade inigualável, suportando o volume mais pesado de tráfego sem que a latência sequer sofra impacto perceptível.
 
 ### 2. Gráfico de Taxa de Falhas (%)
+
+<br>
+<img width="1200" height="700" alt="Image" src="https://github.com/user-attachments/assets/b6b181ff-3e77-44fb-9bb9-49247845062c" />
+<br>
+
 Este gráfico ilustra a quantidade de respostas com erro retornadas pelo sistema.
 - **Python (com cache)** obteve perfeição em cenário Leve e Médio (0% de falhas) e registrou uma mínima de ~4.96% apenas no cenário mais extremo.
 - **Python (sem cache)** não registrou erros do sistema (0%), preferindo aumentar significativamente a latência (tempo de resposta) e o enfileiramento das requisições ao invés de derrubar o serviço com erros 500 ou quebras de parsing.
