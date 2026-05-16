@@ -1,5 +1,14 @@
 # Análise de Testes de Carga - Locust
 
+# Equipe
+
+| Nome                                | Matrícula             |
+|-------------------------------------|-----------------------|
+| Bianca Oriá Leite                   | 2320323               |
+| João Felipe Ribeiro de Melo         | 2315045               |
+| João Pedro Ribeiro Mendes           | 2315069               |
+| Lorenna Aguiar Nunes                | 2315026               |
+
 ## Implementação da versão em Ruby (Sem Cache)
 Para criar a versão da API Ruby sem a utilização de cache (`step6-no-cache`), as seguintes alterações foram feitas em relação ao `step6`:
 1. **Remoção do Redis**: A dependência `redis` foi removida do arquivo `Gemfile`.
